@@ -2,331 +2,507 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Toolivo – Discover tools. Build smarter.</title>
-<meta name="description" content="Toolivo helps you discover useful digital tools, services and resources to build your online presence, improve productivity and grow your business.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ToolivoCo – Discover tools. Build smarter.</title>
+<meta name="description" content="ToolivoCo helps you discover useful digital tools, online services and products to work smarter, create content and build an online business.">
+<meta name="theme-color" content="#050a14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolivoCo">
+<meta property="og:title" content="ToolivoCo – Discover tools. Build smarter.">
+<meta property="og:description" content="A curated guide to digital tools, online services and products for people building online.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23050a14'/%3E%3Cpath d='M18 30h46l-9 12H12zM30 50h20l-9 10v26l-12 6z' fill='%231a6bff'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ToolivoCo","slogan":"Discover tools. Build smarter."}</script>
 <style>
-:root{
-  --bg:#ffffff; --bg-alt:#f4f7fc; --card:#ffffff; --text:#0b1b3a; --muted:#4a5a78;
-  --line:#dde5f2; --accent:#2f6bff; --accent-ink:#1d4fd8; --navy:#0a1730; --navy-2:#102448;
-  --on-navy:#ffffff; --on-navy-muted:#b4c3df; --nav:rgba(10,23,48,.96);
-  --shadow:0 1px 2px rgba(11,27,58,.06),0 8px 24px rgba(11,27,58,.07);
-  --shadow-hover:0 2px 4px rgba(11,27,58,.08),0 16px 36px rgba(11,27,58,.13);
-  --radius:20px; --max:1120px;
-  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
-  color-scheme:light;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#0a1730; --bg-alt:#0d1d3e; --card:#12264d; --text:#eef3ff; --muted:#a9b9d6;
-    --line:#223a68; --accent:#6c9bff; --accent-ink:#8fb3ff; --navy:#071126; --navy-2:#0d1d3e;
-    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.28);
-    --shadow-hover:0 2px 4px rgba(0,0,0,.35),0 16px 36px rgba(0,0,0,.4);
-    color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0a1730; --bg-alt:#0d1d3e; --card:#12264d; --text:#eef3ff; --muted:#a9b9d6;
-  --line:#223a68; --accent:#6c9bff; --accent-ink:#8fb3ff; --navy:#071126; --navy-2:#0d1d3e;
-  color-scheme:dark;
-}
-html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+:root{--bg:#050a14;--bg2:#08101f;--card:#0c1730;--card2:#101e3d;--line:rgba(120,165,255,.16);--text:#eaf1ff;--muted:#9fb2d6;--blue:#1a6bff;--cyan:#19b8ff;--grad:linear-gradient(135deg,#19b8ff,#1a56ff);--btn:linear-gradient(135deg,#1570f5,#2a4cf0);--r:18px;--max:1160px;--font:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);z-index:60}
-h1,h2,h3{line-height:1.15;margin:0 0 .5em;letter-spacing:-.02em}
-p{margin:0 0 1em}
-a{color:var(--accent-ink)}
+html{scroll-behavior:smooth;scroll-padding-top:84px;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.65 var(--font);-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0 0 .5em;line-height:1.12;letter-spacing:-.025em;font-weight:800}
+p{margin:0 0 1em}a{color:var(--cyan)}ul{margin:0;padding:0;list-style:none}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 14px;border-radius:8px;z-index:100}
-.skip:focus{left:8px}
-
-/* Header */
-header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--nav);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
-.bar{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:1.35rem;letter-spacing:-.03em}
-.logo svg{width:30px;height:30px;flex:none}
-.nav{display:flex;align-items:center;gap:6px}
-.nav a.link{color:var(--on-navy-muted);text-decoration:none;padding:8px 14px;border-radius:999px;font-weight:600;font-size:.95rem;transition:color .2s,background .2s}
-.nav a.link:hover{color:#fff;background:rgba(255,255,255,.08)}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;border:0;cursor:pointer;font:inherit;font-weight:700;padding:13px 24px;border-radius:999px;transition:background .2s,transform .2s,box-shadow .2s}
-.btn:hover{background:#4b80ff;transform:translateY(-1px);box-shadow:0 8px 20px rgba(47,107,255,.35)}
-.btn.sm{padding:9px 18px;font-size:.92rem;margin-left:8px}
-.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
-.btn.ghost:hover{background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
-.menu-btn{display:none;background:none;border:0;color:#fff;padding:8px;cursor:pointer;border-radius:10px}
-.menu-btn svg{width:26px;height:26px;display:block}
-
-/* Hero */
-.hero{background:radial-gradient(900px 420px at 85% 0%,rgba(47,107,255,.28),transparent 60%),var(--navy);color:var(--on-navy);padding:96px 0 110px}
-.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.hero h1{font-size:clamp(2.4rem,5.2vw,3.8rem);font-weight:800}
-.hero p.lead{color:var(--on-navy-muted);font-size:1.15rem;max-width:34em;margin-bottom:1.8em}
-.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
-.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:360px;margin-left:auto}
-.tile{aspect-ratio:1;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);display:grid;place-items:center;color:#9dbdff}
-.tile svg{width:34px;height:34px}
-.tile:nth-child(2),.tile:nth-child(6),.tile:nth-child(7){background:var(--accent);color:#fff;border-color:transparent}
-.tile:nth-child(5){background:#fff;color:var(--navy)}
-
-/* Sections */
-section{padding:92px 0}
-section.alt{background:var(--bg-alt)}
-.head{max-width:620px;margin-bottom:44px}
-.head h2{font-size:clamp(1.9rem,3.6vw,2.6rem);font-weight:800}
-.head p{color:var(--muted);margin:0}
-.notice{display:inline-flex;gap:10px;align-items:flex-start;background:var(--bg-alt);border:1px solid var(--line);color:var(--muted);padding:12px 16px;border-radius:14px;font-size:.92rem;margin:0 0 32px;max-width:720px}
-.notice svg{width:20px;height:20px;flex:none;color:var(--accent-ink);margin-top:2px}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
-.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--accent)}
-.card .ico{width:54px;height:54px;border-radius:16px;background:var(--navy);color:#9dbdff;display:grid;place-items:center;margin-bottom:20px}
-.card .ico svg{width:28px;height:28px}
-.card h3{font-size:1.35rem;margin-bottom:.3em}
-.tag{display:inline-block;align-self:flex-start;font-size:.82rem;font-weight:700;color:var(--accent-ink);background:rgba(47,107,255,.1);padding:4px 12px;border-radius:999px;margin-bottom:14px}
-.card p{color:var(--muted);flex:1}
-.card .btn{align-self:flex-start;margin-top:8px}
-.card .small{font-size:.82rem;color:var(--muted);margin:14px 0 0;flex:none}
-
-/* About */
-.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-.about h2{font-size:clamp(1.9rem,3.6vw,2.6rem);font-weight:800}
-.about p{color:var(--muted)}
-.points{display:grid;gap:16px}
-.point{display:flex;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
-.point svg{width:28px;height:28px;flex:none;color:var(--accent-ink)}
-.point h3{font-size:1.05rem;margin:0 0 .2em}
-.point p{margin:0;font-size:.97rem}
-
-/* Contact */
-.contact{background:var(--navy);color:var(--on-navy);text-align:center}
-.contact h2{font-size:clamp(1.9rem,3.6vw,2.6rem);font-weight:800}
-.contact p{color:var(--on-navy-muted);max-width:30em;margin:0 auto 1.6em}
-.mail{font-size:1.15rem}
-
-/* Footer */
-footer{background:var(--navy-2);color:var(--on-navy-muted);padding:64px 0 32px;font-size:.95rem}
-footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:40px}
-footer h3{color:#fff;font-size:1rem;margin-bottom:.8em}
-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-footer a{color:var(--on-navy-muted);text-decoration:none}
-footer a:hover{color:#fff;text-decoration:underline}
-.disclosure{border-top:1px solid rgba(255,255,255,.12);padding-top:24px;font-size:.88rem}
-.disclosure strong{color:#fff}
-.copy{margin:18px 0 0;font-size:.85rem}
-#privacy{scroll-margin-top:90px}
-
-/* Responsive */
-@media (max-width:860px){
-  .hero{padding:64px 0 72px}
-  .hero .grid,.about,footer .cols{grid-template-columns:1fr;gap:36px}
-  .tiles{margin:0;max-width:300px}
-  section{padding:68px 0}
-  .menu-btn{display:block}
-  .nav{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;align-items:stretch;background:var(--navy);padding:12px 24px 22px;border-bottom:1px solid rgba(255,255,255,.1)}
-  .nav.open{display:flex}
-  .nav a.link{padding:14px 12px;border-radius:10px}
-  .btn.sm{margin:10px 0 0;justify-content:center;padding:13px}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 14px;border-radius:8px;z-index:100}.skip:focus{left:8px}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:800;font-size:1.4rem;letter-spacing:-.03em}
+.logo svg{width:36px;height:36px}.logo b{color:var(--cyan);font-weight:800}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--btn);color:#fff;text-decoration:none;border:0;cursor:pointer;font:700 1rem var(--font);padding:13px 24px;border-radius:12px;transition:transform .2s,box-shadow .2s,filter .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(26,107,255,.4);filter:brightness(1.08)}
+.btn.ghost{background:transparent;box-shadow:inset 0 0 0 1.5px var(--line);color:var(--text)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--cyan);filter:none}
+.btn.sm{padding:9px 18px;font-size:.92rem}
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(5,10,20,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.nav{display:flex;align-items:center;gap:2px}
+.nav a.l{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600;font-size:.93rem;transition:color .2s,background .2s}
+.nav a.l:hover{color:#fff;background:rgba(120,165,255,.1)}.nav .btn{margin-left:8px}
+.menu{display:none;background:none;border:1px solid var(--line);color:#fff;padding:8px;border-radius:10px;cursor:pointer}.menu svg{width:24px;height:24px;display:block}
+/* hero */
+.hero{padding:88px 0 96px;background:radial-gradient(760px 400px at 88% 0,rgba(26,107,255,.22),transparent 65%),var(--bg);border-bottom:1px solid var(--line);overflow:hidden}
+.hero .g{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4rem)}
+.hero .lead{color:var(--muted);font-size:1.15rem;max-width:33em;margin-bottom:1.8em}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero-in{animation:in .7s ease both}@keyframes in{from{opacity:0;transform:translateY(12px)}}
+.vis{position:relative;min-height:390px}
+.vis .big{position:absolute;inset:0;margin:auto;width:340px;height:340px;opacity:.14}
+.fc{position:absolute;display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;box-shadow:0 18px 40px rgba(0,0,0,.45);font-weight:700;font-size:.97rem}
+.fc small{display:block;color:var(--muted);font-weight:500;font-size:.8rem}
+.fc .i{width:42px;height:42px;border-radius:12px;background:var(--grad);display:grid;place-items:center;flex:none}.fc .i svg{width:22px;height:22px}
+.fc:nth-child(2){top:12px;left:0}.fc:nth-child(3){top:140px;right:0}.fc:nth-child(4){bottom:12px;left:34px}
+/* sections */
+section{padding:88px 0}section.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.head{max-width:640px;margin-bottom:36px}.head h2{font-size:clamp(1.9rem,3.6vw,2.7rem)}.head p{color:var(--muted);margin:0}
+.note{display:flex;gap:10px;background:rgba(25,184,255,.07);border:1px solid rgba(25,184,255,.28);color:var(--muted);padding:12px 16px;border-radius:12px;font-size:.92rem;margin-bottom:28px;max-width:760px}
+.note svg{width:20px;height:20px;flex:none;color:var(--cyan);margin-top:2px}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:28px}
+.search{flex:1 1 240px;max-width:340px;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:11px 16px;font:inherit;font-size:.96rem}
+.search::placeholder{color:#7f93b8}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:7px 15px;font:600 .88rem var(--font);cursor:pointer;transition:all .2s}
+.chip:hover{color:#fff;border-color:var(--cyan)}.chip[aria-pressed=true]{background:var(--btn);border-color:transparent;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:22px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:transform .25s,border-color .25s,background .25s}
+.card:hover{transform:translateY(-3px);border-color:rgba(25,184,255,.5);background:var(--card2)}
+.tag{align-self:flex-start;font-size:.8rem;font-weight:700;color:var(--cyan);background:rgba(25,184,255,.1);padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.card h3{font-size:1.3rem}.card p.d{color:var(--muted)}
+.ben{display:grid;gap:8px;margin:0 0 18px;font-size:.95rem}
+.ben li{display:flex;gap:10px;align-items:flex-start}.ben svg{width:18px;height:18px;flex:none;color:var(--cyan);margin-top:4px}
+.price{font-weight:700;margin-bottom:14px}
+.card .btn{align-self:flex-start;margin-top:auto}
+.fine{font-size:.8rem;color:#7f93b8;margin:14px 0 0}
+.cat{text-align:left;cursor:pointer;font:inherit;color:inherit}
+.cat .ic{width:48px;height:48px;border-radius:14px;background:var(--grad);display:grid;place-items:center;margin-bottom:18px}.cat .ic svg{width:24px;height:24px}
+.cat h3{font-size:1.1rem;margin-bottom:.3em}.cat p{color:var(--muted);font-size:.93rem;margin:0 0 12px}.cat .n{font-weight:700;font-size:.85rem;color:var(--cyan)}
+.pick{display:grid;grid-template-columns:1.1fr 1fr;gap:28px}.pick .card:only-child{grid-column:1/-1}.pick .card{padding:34px}
+.soon{display:inline-block;font-size:.78rem;font-weight:700;color:#cfdcf7;border:1px dashed var(--line);border-radius:999px;padding:3px 12px;margin-bottom:12px;align-self:flex-start}
+.empty{grid-column:1/-1;color:var(--muted);border:1px dashed var(--line);border-radius:var(--r);padding:30px;text-align:center}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}.about p{color:var(--muted)}
+.pts{display:grid;gap:14px}.pt{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}.pt h3{font-size:1.02rem;margin:0 0 .25em}.pt p{margin:0;font-size:.95rem}
+.contact{text-align:center}.cbox{max-width:680px;margin:0 auto;background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:24px;padding:52px 28px}
+.cbox p{color:var(--muted);max-width:30em;margin:0 auto 1.5em}
+.legal{padding:72px 0;border-top:1px solid var(--line)}
+.doc{max-width:780px}.doc h2{font-size:clamp(1.7rem,3vw,2.2rem)}
+.doc article{padding-top:36px;margin-top:36px;border-top:1px solid var(--line);scroll-margin-top:90px}.doc article:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.doc h3{font-size:1.45rem;margin-bottom:.4em}.doc h4{font-size:1.02rem;margin:1.5em 0 .35em;letter-spacing:-.01em}
+.doc p,.doc li{color:var(--muted);font-size:.97rem}.doc ul{list-style:disc;padding-left:1.3em;margin:0 0 1em}.doc li{margin-bottom:.35em}
+.doc .upd{font-size:.88rem;color:#7f93b8}
+footer{border-top:1px solid var(--line);padding:56px 0 28px;background:#03070f;color:var(--muted);font-size:.94rem}
+footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:36px;margin-bottom:36px}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.8em}footer ul{display:grid;gap:8px}footer a{color:var(--muted);text-decoration:none}footer a:hover{color:#fff;text-decoration:underline}
+.copy{border-top:1px solid var(--line);padding-top:20px;font-size:.85rem;margin:0}
+.sys{margin-top:56px;background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:24px;padding:40px}
+.sys h3.t{font-size:clamp(1.5rem,3vw,2.1rem);max-width:22em}
+.sys h4{font-size:1.2rem;margin:44px 0 16px;letter-spacing:-.01em}
+.sys .lead{color:var(--muted);max-width:46em}
+.logo-plate{display:inline-flex;align-items:center;background:#fff;border-radius:14px;padding:12px 22px;margin-bottom:22px;min-height:58px}
+.logo-plate img{display:block;height:32px;width:auto;max-width:200px}
+.logo-plate .fb{display:none;color:#00a0ff;font-weight:800;font-size:1.3rem}
+.logo-plate.err img{display:none}.logo-plate.err .fb{display:block}
+.sys .note{margin:24px 0 0}
+.mini-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.mini{background:rgba(5,10,20,.45);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.mini h5{margin:0 0 .3em;font-size:1rem;font-weight:700}.mini p{margin:0;color:var(--muted);font-size:.92rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.box{background:rgba(5,10,20,.45);border:1px solid var(--line);border-radius:14px;padding:22px}
+.box h5{margin:0 0 .8em;font-size:1rem}.box li{display:flex;gap:10px;margin-bottom:9px;color:var(--muted);font-size:.94rem}
+.box li::before{content:"";flex:none;width:7px;height:7px;border-radius:2px;background:var(--cyan);margin-top:.65em}
+.box.lim li::before{background:#7f93b8}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.plan{background:rgba(5,10,20,.45);border:1px solid var(--line);border-radius:14px;padding:20px}
+.plan h5{margin:0;font-size:.98rem;color:var(--muted);font-weight:700}.plan .pr{font-size:1.7rem;font-weight:800;margin:.1em 0 .5em;letter-spacing:-.02em}
+.plan ul{display:grid;gap:4px;color:var(--muted);font-size:.9rem}
+.small{font-size:.88rem;color:var(--muted);margin:14px 0 0}
+.rev .card{padding:26px}.rev blockquote{margin:0 0 18px;font-size:1.02rem;line-height:1.55;flex:1}
+.rev .who{font-weight:700;margin:0}.rev .meta{color:var(--muted);font-size:.86rem;margin:0 0 14px}
+.rate{display:inline-block;font-weight:700;color:var(--cyan);font-size:.9rem;margin-left:8px}
+.rev a.src{font-weight:600;font-size:.92rem}
+.cta2{margin-top:44px;border-top:1px solid var(--line);padding-top:32px}
+.cta2 .acts{margin-bottom:0}
+@media(max-width:900px){.sys{padding:26px 20px;border-radius:20px}.two{grid-template-columns:1fr}}
+@media(max-width:900px){
+ .hero{padding:56px 0 64px}.hero .g,.about,.pick{grid-template-columns:1fr;gap:34px}.vis{min-height:330px}
+ section{padding:64px 0}footer .cols{grid-template-columns:1fr 1fr}
+ .menu{display:block}.nav{display:none;position:absolute;top:70px;left:0;right:0;flex-direction:column;align-items:stretch;background:#050a14;border-bottom:1px solid var(--line);padding:10px 24px 20px}
+ .nav.open{display:flex}.nav a.l{padding:13px 10px}.nav .btn{margin:10px 0 0}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(max-width:520px){.fc{position:relative;inset:auto!important;margin-bottom:12px}.vis{min-height:0}.vis .big{display:none}footer .cols{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#19b8ff"/><stop offset="1" stop-color="#1a4fff"/></linearGradient>
+<symbol id="mark" viewBox="30 85 960 860"><g fill="url(#g)"><path d="M60 436Q40 436 48 420L190 270Q200 252 230 252H625Q645 252 645 270V345Q645 360 635 370L570 428Q560 436 540 436Z"/><path d="M262 560Q262 475 340 472H520Q540 476 530 490L455 565Q442 578 442 600V780Q442 795 430 805L280 925Q262 935 260 910Z"/><path d="M520 548L640 420Q650 410 665 410H765Q780 412 780 430V490Q780 500 770 510L720 556Q710 563 690 563H530Q512 560 520 548Z"/><rect x="682" y="210" width="136" height="134" rx="22"/><rect x="834" y="97" width="142" height="130" rx="22"/><rect x="813" y="330" width="95" height="90" rx="16"/></g></symbol>
+</defs></svg>
 <a class="skip" href="#main">Skip to content</a>
-
-<header class="site">
-  <div class="wrap bar">
-    <a class="logo" href="#home" aria-label="Toolivo home">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2f6bff"/><path d="M9 11h14M16 11v12" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>
-      Toolivo
-    </a>
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    <nav class="nav" id="nav" aria-label="Main">
-      <a class="link" href="#home">Home</a>
-      <a class="link" href="#tools">Explore Tools</a>
-      <a class="link" href="#about">About</a>
-      <a class="link" href="#contact">Contact</a>
-      <a class="btn sm" href="#tools">See recommendations</a>
-    </nav>
-  </div>
-</header>
+<header class="site"><div class="wrap bar">
+ <a class="logo" href="#home" aria-label="ToolivoCo home"><svg aria-hidden="true"><use href="#mark"/></svg><span>Toolivo<b>Co</b></span></a>
+ <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ <nav class="nav" id="nav" aria-label="Main">
+  <a class="l" href="#home">Home</a><a class="l" href="#explore">Explore</a><a class="l" href="#categories">Categories</a><a class="l" href="#top-picks">Top Picks</a><a class="l" href="#guides">Guides</a><a class="l" href="#about">About</a><a class="l" href="#contact">Contact</a>
+  <a class="btn sm" href="#explore">Explore Tools</a>
+ </nav>
+</div></header>
 
 <main id="main">
-  <section class="hero" id="home">
-    <div class="wrap grid">
-      <div>
-        <h1>Discover the tools to build smarter.</h1>
-        <p class="lead">Explore useful digital tools, services and resources designed to help you build your online presence, improve productivity and grow your business.</p>
-        <div class="actions">
-          <a class="btn" href="#tools">Explore Tools</a>
-          <a class="btn ghost" href="#about">What is Toolivo?</a>
-        </div>
-      </div>
-      <div class="tiles" aria-hidden="true">
-        <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
-        <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg></div>
-        <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
-        <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 6.5 3 3M4 20l1-4L16 5a2.1 2.1 0 0 1 3 3L8 19z"/></svg></div>
-        <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
-        <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9m6 10V5m6 14v-7m4 7H2"/></svg></div>
-        <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
-        <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></div>
-        <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4a5 5 0 0 0-5 6.5L3 17v4h4l6.5-6A5 5 0 0 0 20 10l-3 3-3-1-1-3z"/></svg></div>
-      </div>
-    </div>
-  </section>
+<section class="hero" id="home"><div class="wrap g">
+ <div class="hero-in">
+  <h1>Find the right tools to build, create and grow online.</h1>
+  <p class="lead">ToolivoCo is a curated guide to digital tools, online services and products that help you work smarter, create content and build an online business.</p>
+  <div class="acts"><a class="btn" href="#explore">Explore Tools</a><a class="btn ghost" href="#top-picks">See Top Picks</a></div>
+ </div>
+ <div class="vis" aria-hidden="true">
+  <svg class="big"><use href="#mark"/></svg>
+  <div class="fc"><span class="i" data-ic="ai"></span><span>AI Tools<small>Work faster with automation</small></span></div>
+  <div class="fc"><span class="i" data-ic="web"></span><span>Website &amp; Hosting<small>Get your business online</small></span></div>
+  <div class="fc"><span class="i" data-ic="freelance"></span><span>Freelance &amp; Online Services<small>Hire skilled help</small></span></div>
+ </div>
+</div></section>
 
-  <section id="tools">
-    <div class="wrap">
-      <div class="head">
-        <h2>Recommended tools</h2>
-        <p>A starting selection of third-party tools and services we think are worth a look.</p>
-      </div>
-      <p class="notice">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
-        <span>These are third-party products and services. Toolivo may earn a commission if you purchase through our links, at no additional cost to you. <a href="#disclosure">Read the full disclosure</a>.</span>
-      </p>
-      <div class="cards" id="toolCards"></div>
-    </div>
-  </section>
+<section id="explore"><div class="wrap">
+ <div class="head"><h2>Explore tools</h2><p>Search by name or browse by category. We’ll keep adding recommendations over time.</p></div>
+ <p class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg><span>Recommendations are third-party products and services. ToolivoCo may earn a commission from qualifying purchases made through our links, at no extra cost to you. <a href="#disclosure">Affiliate disclosure</a></span></p>
+ <div class="tools"><input class="search" id="q" type="search" placeholder="Search tools…" aria-label="Search tools"><div class="chips" id="chips" role="group" aria-label="Filter by category"></div></div>
+ <p id="count" class="fine" aria-live="polite" style="margin:0 0 16px"></p>
+ <div class="grid" id="results"></div>
+</div></section>
 
-  <section class="alt" id="about">
-    <div class="wrap about">
-      <div>
-        <h2>What is Toolivo?</h2>
-        <p>Toolivo exists to make discovering useful digital tools and online services easier. The internet is full of software and platforms, and it’s hard to know where to start, especially when you’re building something new.</p>
-        <p>We highlight practical options for people starting an online business, running a small company or creating content, so you can make informed decisions with less guesswork.</p>
-      </div>
-      <div class="points">
-        <div class="point">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-          <div><h3>Practical recommendations</h3><p>We focus on tools that solve real problems for people building online.</p></div>
-        </div>
-        <div class="point">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>
-          <div><h3>Accessible to beginners</h3><p>Plain-language descriptions and approachable options, whatever your experience.</p></div>
-        </div>
-        <div class="point">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>
-          <div><h3>Transparent by design</h3><p>We’re upfront that we earn commissions from some links, so you always know how Toolivo works.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="alt" id="categories"><div class="wrap">
+ <div class="head"><h2>Browse by category</h2><p>Pick an area to see the tools we’ve listed so far. Categories without listings are on our roadmap.</p></div>
+ <div class="grid" id="catGrid"></div>
+</div></section>
 
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <h2>Get in touch.</h2>
-      <p>Have a question, suggestion or business enquiry? We’d love to hear from you.</p>
-      <a class="btn mail" id="mailBtn" href="#">Email us</a>
-    </div>
-  </section>
+<section id="top-picks"><div class="wrap">
+ <div class="head"><h2>Top picks</h2><p>Featured tools and services to start with.</p></div>
+ <div class="pick" id="picks"></div>
+
+ <div class="sys" id="systeme">
+  <div class="logo-plate" id="sysLogoPlate"><img id="sysLogo" src="https://d1yei2z3i6k35z.cloudfront.net/161/688353534aac6_Image.svg" alt="Systeme.io logo" height="32" decoding="async" loading="lazy"><span class="fb" aria-hidden="true">systeme.io</span></div>
+  <h3 class="t">Systeme.io: an all-in-one platform for online businesses</h3>
+  <p class="lead">Systeme.io combines website and funnel building, email marketing, automation, online courses and affiliate programme management in one account, so you can run more of your online business in a single place.</p>
+  <p class="lead">This overview is independently researched from Systeme.io’s official website and pricing page. ToolivoCo hasn’t tested the platform yet, so it isn’t a hands-on review.</p>
+  <div class="acts"><a class="btn" data-systeme="aff" href="https://systeme.io/?sa=sa0288162477c0174e603f86102678bc48111c6c38" target="_blank" rel="sponsored nofollow noopener noreferrer">Visit Systeme.io</a><a class="btn ghost" data-systeme="pricing" href="https://systeme.io/pricing" target="_blank" rel="nofollow noopener noreferrer">View official pricing</a></div>
+  <p class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg><span><strong>Disclosure:</strong> ToolivoCo participates in the Systeme.io affiliate programme. If you sign up or purchase through our links, we may earn a commission at no additional cost to you. Our recommendations aim to provide useful and accurate information.</span></p>
+
+  <h4>What Systeme.io offers</h4>
+  <div class="mini-grid">
+   <div class="mini"><h5>Websites and landing pages</h5><p>Build websites, blogs and funnel pages with the built-in page editor.</p></div>
+   <div class="mini"><h5>Sales funnels</h5><p>Create funnels to sell products. Its plan comparison lists order bumps and one-click upsells.</p></div>
+   <div class="mini"><h5>Email marketing</h5><p>Send campaigns and newsletters. Unlimited email sending is listed on all plans.</p></div>
+   <div class="mini"><h5>Marketing automation</h5><p>Use automation rules and workflows to handle repetitive marketing tasks.</p></div>
+   <div class="mini"><h5>Online courses</h5><p>Create and sell courses. Unlimited students are listed on all plans.</p></div>
+   <div class="mini"><h5>Affiliate programme management</h5><p>Set up and manage an affiliate programme for your own products.</p></div>
+   <div class="mini"><h5>Online business management</h5><p>Contact management, CRM pipelines, a booking calendar, communities and sub-accounts.</p></div>
+  </div>
+
+  <h4>Who it may suit</h4>
+  <div class="mini-grid">
+   <div class="mini"><h5>Entrepreneurs</h5><p>Launching a first online offer without assembling several separate tools.</p></div>
+   <div class="mini"><h5>Freelancers</h5><p>Selling services or digital products and following up with leads by email.</p></div>
+   <div class="mini"><h5>Creators</h5><p>Packaging knowledge into courses, newsletters or membership-style content.</p></div>
+   <div class="mini"><h5>Small businesses</h5><p>Bringing a website, funnels and email marketing together in one account.</p></div>
+  </div>
+
+  <h4>Advantages and limitations</h4>
+  <div class="two">
+   <div class="box"><h5>Main advantages</h5><ul>
+    <li>Many business tools in a single account, according to Systeme.io’s feature list.</li>
+    <li>A free plan is available, and Systeme.io says no credit card is required.</li>
+    <li>Unlimited email sending and unlimited students are listed on all plans.</li>
+    <li>No transaction fees from Systeme.io on all plans (payment processors may charge their own).</li>
+    <li>Free migration and 24/7 email support are listed on its pricing page.</li>
+   </ul></div>
+   <div class="box lim"><h5>Potential limitations</h5><ul>
+    <li>The free plan has low caps: 2,000 contacts, 3 funnels and 1 course, plus 1 automation rule and 1 email campaign, per Systeme.io’s FAQ.</li>
+    <li>Plans are mostly tiered by contact numbers, so growing lists move you to higher tiers.</li>
+    <li>Some users on review sites describe the design options and customisation as basic compared with specialist tools.</li>
+    <li>An all-in-one platform may not match the depth of dedicated software for any one task.</li>
+    <li>ToolivoCo hasn’t tested the platform, so check the details that matter to you before committing.</li>
+   </ul></div>
+  </div>
+
+  <h4>Plans and pricing</h4>
+  <div class="plans" id="plans"></div>
+  <p class="small" id="planNote"></p>
+
+  <h4>Who it’s best suited for</h4>
+  <p class="lead" style="margin:0">People who want to launch and manage an online business without stitching together several separate tools, such as entrepreneurs, freelancers, creators and small businesses, especially those starting out on a budget.</p>
+
+  <h4>What Users Are Saying</h4>
+  <div class="grid rev" id="reviews"></div>
+  <p class="small">These are excerpts chosen by ToolivoCo from public reviews on third-party sites. They are the opinions of the individual reviewers, not ToolivoCo testimonials, and experiences vary. Read the full reviews at each source.</p>
+
+  <div class="cta2">
+   <h4 style="margin-top:0">Want to take a closer look?</h4>
+   <div class="acts"><a class="btn" data-systeme="aff" href="https://systeme.io/?sa=sa0288162477c0174e603f86102678bc48111c6c38" target="_blank" rel="sponsored nofollow noopener noreferrer">Get Started with Systeme.io</a><a class="btn ghost" data-systeme="pricing" href="https://systeme.io/pricing" target="_blank" rel="nofollow noopener noreferrer">Compare plans</a></div>
+   <p class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg><span><strong>Disclosure:</strong> ToolivoCo participates in the Systeme.io affiliate programme. If you sign up or purchase through our links, we may earn a commission at no additional cost to you. Our recommendations aim to provide useful and accurate information.</span></p>
+  </div>
+ </div>
+</div></section>
+
+<section class="alt" id="guides"><div class="wrap">
+ <div class="head"><h2>Guides &amp; resources</h2><p>Comparisons, tutorials and recommendations are planned for this space. Nothing is published yet.</p></div>
+ <div class="grid" id="guideGrid"></div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+ <div><h2 style="font-size:clamp(1.9rem,3.6vw,2.7rem)">About ToolivoCo</h2>
+  <p>ToolivoCo helps people discover useful digital tools, online services and products that can help them work smarter, create content and build online businesses.</p>
+  <p>The web is crowded with software and platforms. We aim to make it easier to find practical options and understand what each one is for, so you can decide with confidence.</p></div>
+ <div class="pts">
+  <div class="pt"><h3>Practical focus</h3><p>Tools for real tasks: building a site, finding talent, marketing and productivity.</p></div>
+  <div class="pt"><h3>Beginner friendly</h3><p>Plain-language descriptions, whatever your experience level.</p></div>
+  <div class="pt"><h3>Transparent</h3><p>We use affiliate links and say so clearly wherever they appear.</p></div>
+ </div>
+</div></section>
+
+<section class="alt contact" id="contact"><div class="wrap"><div class="cbox">
+ <h2 style="font-size:clamp(1.9rem,3.6vw,2.7rem)">Get in touch.</h2>
+ <p>Have a question, suggestion or business enquiry? We’d love to hear from you.</p>
+ <a class="btn" id="mailBtn" href="#contact">Email us</a>
+</div></div></section>
+
+<div class="legal"><div class="wrap doc">
+ <h2>Legal information</h2>
+ <article id="disclosure">
+  <h3>Affiliate Disclosure</h3>
+  <p>ToolivoCo may earn commissions from qualifying purchases or sign-ups made through certain links on this website, at no additional cost to you. ToolivoCo currently participates in the Systeme.io affiliate programme, and links to Systeme.io on this site are affiliate links. Affiliate links are marked with this disclosure or a similar notice and use <code>rel="sponsored"</code>.</p>
+  <p>Third-party products and services are not owned or operated by ToolivoCo. We aim to provide useful and accurate information, but you should always check a provider’s own website for current features, pricing and terms before you decide.</p>
+ </article>
+
+ <article id="privacy">
+  <h3>Privacy Policy</h3>
+  <p class="upd">Last updated: 5 December 2026</p>
+  <p>ToolivoCo (“we”, “us”) runs this website, which helps people discover digital tools and online services. We respect your privacy and handle personal information in line with the Privacy Act 1988 (Cth) and the Australian Privacy Principles, to the extent they apply to us. You can contact us at <a class="mailInline" href="#contact"></a>.</p>
+  <h4>Information we collect</h4>
+  <ul>
+   <li><strong>Information you send us.</strong> This website has no contact form, user accounts, comments or newsletter sign-up. If you email us, we receive your email address, your name if you include it, and the content of your message.</li>
+   <li><strong>Technical information.</strong> The website is hosted using Cloudflare. Like most hosting providers, Cloudflare may process technical data such as your IP address, browser and device type and the pages requested, to deliver, secure and operate the site.</li>
+   <li><strong>Search and filters.</strong> The search box and category filters run in your browser. What you type is not sent to us.</li>
+  </ul>
+  <p>At the time of writing, this website does not use analytics, advertising or tracking cookies of its own. If that changes, we will update this policy.</p>
+  <h4>How we use information</h4>
+  <p>We use the information you send us to read and respond to your enquiry and to keep reasonable records of it. We use technical information only as needed to run and secure the website. We do not sell your personal information, and we do not use enquiry details for marketing unless you ask us to.</p>
+  <h4>How contact enquiries are handled</h4>
+  <p>Enquiries are received by email at <a class="mailInline" href="#contact"></a>. Emails are stored with our email provider (Google Gmail), whose servers may be located outside Australia. We keep correspondence only for as long as we need it to deal with your enquiry and for sensible record keeping, then delete it. We may disclose information if the law requires it.</p>
+  <h4>Affiliate links and third-party websites</h4>
+  <p>When you click a link to a third-party site such as Systeme.io, you leave this website. That site, and the affiliate programme it uses, may set cookies or use similar technology to record that you were referred by us so that a commission can be attributed. We do not ask providers for your personal information. Their handling of your information is covered by their own privacy policies, which we encourage you to read.</p>
+  <p>Some content on this site, such as the Systeme.io logo, is loaded directly from Systeme.io’s servers, so your browser connects to those servers when that content is displayed.</p>
+  <h4>Overseas disclosure</h4>
+  <p>Providers such as Cloudflare, Google and Systeme.io may process information outside Australia. We cannot control how these providers handle information, but we choose reputable services.</p>
+  <h4>Security</h4>
+  <p>We take reasonable steps to protect personal information we hold from misuse, loss and unauthorised access. No method of transmission over the internet is completely secure.</p>
+  <h4>Access, correction and complaints</h4>
+  <p>You can ask to access or correct the personal information we hold about you, or raise a privacy concern, by emailing <a class="mailInline" href="#contact"></a>. We will respond within a reasonable time. If you are not satisfied, you can complain to the Office of the Australian Information Commissioner at <a href="https://www.oaic.gov.au/" target="_blank" rel="noopener noreferrer">oaic.gov.au</a>.</p>
+  <h4>Changes to this policy</h4>
+  <p>We may update this policy from time to time. The “last updated” date above shows when it last changed.</p>
+ </article>
+
+ <article id="terms">
+  <h3>Terms of Use</h3>
+  <p class="upd">Last updated: 5 December 2026</p>
+  <p>By using this website you agree to these terms. If you do not agree, please do not use the site.</p>
+  <h4>General information only</h4>
+  <p>The content on ToolivoCo is general information about digital tools and online services. It is not financial, legal, business or other professional advice, and it does not take your personal circumstances into account. Decide for yourself whether a product is right for you.</p>
+  <h4>Recommendations and affiliate links</h4>
+  <p>We may earn a commission if you sign up or buy through our affiliate links, as explained in our Affiliate Disclosure above. We aim to keep information accurate, but features, plans and prices change, so please confirm details on the provider’s official website. Any purchase is a contract between you and the provider, not with ToolivoCo. The provider is responsible for its product, support and refunds.</p>
+  <h4>Reviews and third-party content</h4>
+  <p>Customer review excerpts shown on this site come from independent third-party platforms. They are the opinions of the individual reviewers, not ToolivoCo testimonials, and individual experiences vary. We link to the original source of each review.</p>
+  <h4>Third-party websites</h4>
+  <p>Links to other websites are provided for convenience. We do not control those sites and are not responsible for their content, availability or policies.</p>
+  <h4>Intellectual property</h4>
+  <p>The ToolivoCo name, logo, design and original content belong to us. Third-party names, logos and trademarks, including Systeme.io’s, belong to their respective owners and are used to identify the products we discuss. You may view and share links to this site for personal, non-commercial use, but must not copy or reuse our content without permission.</p>
+  <h4>Acceptable use</h4>
+  <p>Do not use the website unlawfully or in a way that interferes with its operation or security.</p>
+  <h4>Availability</h4>
+  <p>We try to keep the site available and accurate but do not guarantee it will be uninterrupted or error-free.</p>
+  <h4>Australian Consumer Law and liability</h4>
+  <p>Nothing in these terms excludes, restricts or modifies any right or remedy you have under the Australian Consumer Law or other laws that cannot be excluded. Subject to that, and to the extent permitted by law, we are not liable for any loss arising from your use of this website, reliance on its content, or your dealings with third-party providers.</p>
+  <h4>Changes and governing law</h4>
+  <p>We may update these terms from time to time, and the version on this page applies when you use the site. These terms are governed by the laws of Australia, and you submit to the non-exclusive jurisdiction of Australian courts.</p>
+  <h4>Contact</h4>
+  <p>Questions about these terms? Email <a class="mailInline" href="#contact"></a>.</p>
+ </article>
+</div></div>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="cols">
-      <div>
-        <a class="logo" href="#home" aria-label="Toolivo home">
-          <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2f6bff"/><path d="M9 11h14M16 11v12" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>
-          Toolivo
-        </a>
-        <p style="margin-top:14px;max-width:26em">Discover tools. Build smarter. A guide to useful digital tools, services and resources for people building online.</p>
-      </div>
-      <div>
-        <h3>Explore</h3>
-        <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#tools">Explore Tools</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Contact &amp; legal</h3>
-        <ul>
-          <li><a id="mailLink" href="#"></a></li>
-          <li><a href="#privacy">Privacy Policy</a></li>
-          <li><a href="#disclosure">Affiliate Disclosure</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="disclosure" id="disclosure">
-      <p><strong>Affiliate disclosure.</strong> Toolivo may earn commissions from qualifying purchases made through certain links on this site, at no additional cost to you. We only feature products and services that we believe may be useful to our audience. Third-party products and services are not owned or operated by Toolivo.</p>
-      <p id="privacy"><strong>Privacy Policy.</strong> Our full Privacy Policy will be published here before launch.</p>
-      <p class="copy">© <span id="year">2026</span> Toolivo. All rights reserved.</p>
-    </div>
-  </div>
-</footer>
+<footer><div class="wrap">
+ <div class="cols">
+  <div><a class="logo" href="#home" aria-label="ToolivoCo home"><svg aria-hidden="true"><use href="#mark"/></svg><span>Toolivo<b>Co</b></span></a><p style="margin-top:14px;max-width:26em">Discover tools. Build smarter.</p></div>
+  <div><h3>Navigate</h3><ul><li><a href="#explore">Explore</a></li><li><a href="#categories">Categories</a></li><li><a href="#top-picks">Top Picks</a></li><li><a href="#guides">Guides</a></li></ul></div>
+  <div><h3>Company</h3><ul><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li><li><a id="mailLink" href="#contact"></a></li></ul></div>
+  <div><h3>Legal</h3><ul><li><a href="#privacy">Privacy Policy</a></li><li><a href="#terms">Terms of Use</a></li><li><a href="#disclosure">Affiliate Disclosure</a></li></ul></div>
+ </div>
+ <p class="fine" style="margin:0 0 18px"><strong style="color:#fff">Affiliate disclosure:</strong> ToolivoCo may earn commissions from qualifying purchases made through certain links on this site, at no additional cost to you.</p>
+ <p class="copy">© <span id="year">2026</span> ToolivoCo. All rights reserved. Some links are affiliate links.</p>
+</div></footer>
 
 <script>
-/* ============ EDIT ME ============
-   1. Replace the contact email below.
-   2. Replace each product's `url` with your real affiliate link.
-   3. To add a product, copy one block in TOOLS and edit it.
-   ================================= */
-var CONTACT_EMAIL = "contact@YOURDOMAIN.com";
+/* ================= EDIT HERE ================= */
+var CONFIG = { email: "kogoerwork@gmail.com" };   // contact email (used in all mailto links)
 
-var ICONS = {
-  funnel: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg>',
-  people: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg>'
+/* Systeme.io: change the affiliate link here and every Systeme.io button updates. */
+var SYSTEME = {
+ officialUrl:"https://systeme.io/",
+ affiliateUrl:"https://systeme.io/?sa=sa0288162477c0174e603f86102678bc48111c6c38",
+ pricingUrl:"https://systeme.io/pricing",
+ pricingNote:"Plans and limits are shown as listed on Systeme.io’s pricing page, which was last updated April 2026 according to that page. They may change, so always confirm on the official pricing page.",
+ plans:[
+  {name:"Free",price:"Free",points:["2,000 contacts","3 sales funnels","1 course"]},
+  {name:"Startup",price:"$17/month",points:["5,000 contacts","10 sales funnels","5 courses"]},
+  {name:"Webinar",price:"$47/month",points:["10,000 contacts","50 sales funnels","20 courses","Evergreen webinars"]},
+  {name:"Unlimited",price:"$97/month",points:["Unlimited contacts","Unlimited funnels","Unlimited courses","Unlimited automation rules"]}
+ ]
 };
 
-var TOOLS = [
-  {
-    name: "Systeme.io",
-    category: "Online business platform",
-    icon: "funnel",
-    description: "An online platform offering website creation, sales funnels, email marketing and tools for running an online business.",
-    button: "Explore Systeme.io",
-    url: "https://example.com/replace-with-your-systeme-io-affiliate-link"
-  },
-  {
-    name: "Fiverr",
-    category: "Freelance marketplace",
-    icon: "people",
-    description: "A marketplace where you can discover freelancers offering services such as graphic design, website development, video editing and more.",
-    button: "Explore Fiverr",
-    url: "https://example.com/replace-with-your-fiverr-affiliate-link"
-  }
+/* Reviews: genuine excerpts, shown with their original source. Leave rating/date blank if unknown. */
+var REVIEWS = [
+ {name:"Heikki Lepola",role:"",platform:"Trustpilot",rating:"5/5",date:"2 December 2026",
+  quote:"The platform is very easy to use, I really recommend it!",
+  url:"https://www.trustpilot.com/review/systeme.io",linkText:"Read on Trustpilot"},
+ {name:"Mark D",role:"CEO, Professional Training & Coaching",platform:"Capterra",rating:"",date:"12 March 2025",
+  quote:"A great system that allows you to build websites, blogs, funnels, landing pages...",
+  url:"https://www.capterra.com/p/198994/Systeme/reviews/",linkText:"Read on Capterra"},
+ {name:"Deputy Manager Performance Insights",role:"",platform:"G2",rating:"3.5/5",date:"",
+  quote:"I like how Systeme.io manages the end-to-end funnel, from user sign-in to email sending, course purchasing...",
+  url:"https://vendor.g2.com/vendors/systeme-io/systeme-io",linkText:"View on G2"}
 ];
 
-(function(){
-  var box = document.getElementById("toolCards");
-  TOOLS.forEach(function(t){
-    var c = document.createElement("article");
-    c.className = "card";
-    var ico = document.createElement("div"); ico.className = "ico"; ico.innerHTML = ICONS[t.icon] || ICONS.funnel;
-    var tag = document.createElement("span"); tag.className = "tag"; tag.textContent = t.category;
-    var h = document.createElement("h3"); h.textContent = t.name;
-    var p = document.createElement("p"); p.textContent = t.description;
-    var a = document.createElement("a"); a.className = "btn"; a.href = t.url; a.target = "_blank";
-    a.rel = "sponsored noopener noreferrer"; a.textContent = t.button;
-    var s = document.createElement("p"); s.className = "small"; s.textContent = "Third-party service. Affiliate link.";
-    [ico, tag, h, p, a, s].forEach(function(n){ c.appendChild(n); });
-    box.appendChild(c);
-  });
+var CATEGORIES = [
+ {id:"ai",name:"AI Tools",icon:"ai",blurb:"Assistants and automation to save time."},
+ {id:"business",name:"Business & Entrepreneurship",icon:"business",blurb:"Platforms for starting and running a business."},
+ {id:"marketing",name:"Marketing & Social Media",icon:"marketing",blurb:"Email, social and audience-growth tools."},
+ {id:"web",name:"Website & Hosting",icon:"web",blurb:"Build, host and manage your online presence."},
+ {id:"productivity",name:"Productivity",icon:"productivity",blurb:"Stay organised and get more done."},
+ {id:"design",name:"Design & Creative Tools",icon:"design",blurb:"Create graphics, video and content."},
+ {id:"freelance",name:"Freelance & Online Services",icon:"freelance",blurb:"Find skilled people for your projects."}
+];
 
-  var mail = "mailto:" + CONTACT_EMAIL;
-  document.getElementById("mailBtn").href = mail;
-  document.getElementById("mailBtn").textContent = CONTACT_EMAIL;
-  var ml = document.getElementById("mailLink"); ml.href = mail; ml.textContent = CONTACT_EMAIL;
-  document.getElementById("year").textContent = new Date().getFullYear();
+/* Add, remove or edit products here. `category` must match a category id above.
+   `pricing`: leave "" unless verified. `url`: replace with your real affiliate link. */
+var PRODUCTS = [
+ {name:"Systeme.io",category:"business",featured:true,
+  description:"An online platform offering website creation, sales funnels, email marketing and tools for running an online business.",
+  benefits:["Website, funnel and blog building","Email marketing and automation","Online courses and affiliate programme tools"],
+  pricing:"Free plan available. Paid plans are listed on the official pricing page.",
+  url:SYSTEME.affiliateUrl,button:"Visit Systeme.io",
+  disclosure:"Disclosure: ToolivoCo participates in the Systeme.io affiliate programme. If you sign up or purchase through our links, we may earn a commission at no additional cost to you."},
+ ];
 
-  var btn = document.getElementById("menuBtn"), nav = document.getElementById("nav");
-  function setMenu(open){ nav.classList.toggle("open", open); btn.setAttribute("aria-expanded", open); btn.setAttribute("aria-label", open ? "Close menu" : "Open menu"); }
-  btn.addEventListener("click", function(){ setMenu(!nav.classList.contains("open")); });
-  nav.addEventListener("click", function(e){ if (e.target.tagName === "A") setMenu(false); });
-  document.addEventListener("keydown", function(e){ if (e.key === "Escape") setMenu(false); });
-})();
+/* Guides: add objects like {title:"", summary:"", type:"Comparison", url:"guides/example.html"} when published. */
+var GUIDES = [];
+/* ============================================= */
+
+var IC = {
+ ai:"M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7L5.500 9.500l4.700-1.800zM19 15l.8 2.2 2.200.8-2.200.8L19 21l-.8-2.200L16 18l2.200-.8z",
+ business:"M3 8h18v11H3zM9 8V5h6v3M3 13h18",
+ marketing:"M4 10v4h3l8 4V6L7 10zM18 9a4 4 0 0 1 0 6",
+ web:"M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18",
+ productivity:"M4 4h16v16H4zM8 12l3 3 5-6",
+ design:"M14 5l5 5L8 21H3v-5z",
+ freelance:"M9 11a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM2.500 20a6.500 6.500 0 0 1 13 0M16 4.500a3.500 3.500 0 0 1 0 7M18 14.500a6.500 6.500 0 0 1 3.500 5.500",
+ check:"M5 12l5 5 9-10"
+};
+function svg(k,c){return '<svg viewBox="0 0 24 24" fill="none" stroke="'+(c||'#fff')+'" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+IC[k]+'"/></svg>';}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+function catName(id){for(var i=0;i<CATEGORIES.length;i++)if(CATEGORIES[i].id===id)return CATEGORIES[i].name;return id;}
+
+var state={cat:"all",q:""};
+
+function productCard(p,big){
+ var c=el("article","card");
+ c.appendChild(el("span","tag",catName(p.category)));
+ c.appendChild(el("h3","",p.name));
+ c.appendChild(el("p","d",p.description));
+ if(p.benefits&&p.benefits.length){var u=el("ul","ben");p.benefits.forEach(function(b){var li=el("li");li.innerHTML=svg("check","currentColor");li.appendChild(el("span","",b));u.appendChild(li);});c.appendChild(u);}
+ if(p.pricing)c.appendChild(el("div","price",p.pricing));
+ var a=el("a","btn",p.button||("Explore "+p.name));a.href=p.url;a.target="_blank";a.rel="sponsored nofollow noopener noreferrer";c.appendChild(a);
+ c.appendChild(el("p","fine",p.disclosure||"Third-party service. Affiliate link: we may earn a commission at no extra cost to you."));
+ return c;
+}
+
+function renderChips(){
+ var box=document.getElementById("chips");box.innerHTML="";
+ [{id:"all",name:"All"}].concat(CATEGORIES).forEach(function(k){
+  var b=el("button","chip",k.name);b.type="button";b.setAttribute("aria-pressed",String(state.cat===k.id));
+  b.onclick=function(){state.cat=k.id;renderChips();renderResults();};box.appendChild(b);
+ });
+}
+function renderResults(){
+ var box=document.getElementById("results");box.innerHTML="";
+ var q=state.q.toLowerCase();
+ var list=PRODUCTS.filter(function(p){
+  return (state.cat==="all"||p.category===state.cat)&&(!q||(p.name+" "+p.description+" "+catName(p.category)).toLowerCase().indexOf(q)>-1);
+ });
+ list.forEach(function(p){box.appendChild(productCard(p));});
+ if(!list.length)box.appendChild(el("div","empty",state.cat==="all"&&!q?"No tools listed yet.":"No tools match this filter yet. We’re adding more recommendations over time."));
+ document.getElementById("count").textContent=list.length+(list.length===1?" tool":" tools");
+}
+function renderCategories(){
+ var box=document.getElementById("catGrid");box.innerHTML="";
+ CATEGORIES.forEach(function(k){
+  var n=PRODUCTS.filter(function(p){return p.category===k.id;}).length;
+  var b=el("button","card cat");b.type="button";
+  var ic=el("div","ic");ic.innerHTML=svg(k.icon);b.appendChild(ic);
+  b.appendChild(el("h3","",k.name));b.appendChild(el("p","",k.blurb));
+  b.appendChild(el("span","n",n?n+(n===1?" tool":" tools"):"Coming soon"));
+  b.onclick=function(){state.cat=k.id;state.q="";document.getElementById("q").value="";renderChips();renderResults();document.getElementById("explore").scrollIntoView();};
+  box.appendChild(b);
+ });
+}
+function renderPicks(){
+ var box=document.getElementById("picks");box.innerHTML="";
+ var f=PRODUCTS.filter(function(p){return p.featured;});
+ f.forEach(function(p){box.appendChild(productCard(p,true));});
+ if(!f.length)box.appendChild(el("div","empty","Top picks will appear here."));
+}
+function renderGuides(){
+ var box=document.getElementById("guideGrid");box.innerHTML="";
+ if(GUIDES.length){GUIDES.forEach(function(g){var c=el("article","card");c.appendChild(el("span","tag",g.type||"Guide"));c.appendChild(el("h3","",g.title));c.appendChild(el("p","d",g.summary));var a=el("a","btn sm","Read guide");a.href=g.url;c.appendChild(a);box.appendChild(c);});return;}
+ [["Product comparisons","Side-by-side looks at similar tools."],["Tutorials","Step-by-step help for getting started."],["Recommendations","Curated lists for specific goals."],["Articles","Practical tips for building online."]].forEach(function(g){
+  var c=el("article","card");c.appendChild(el("span","soon","Coming soon"));c.appendChild(el("h3","",g[0]));c.appendChild(el("p","d",g[1]));box.appendChild(c);
+ });
+}
+
+document.querySelectorAll("[data-ic]").forEach(function(n){n.innerHTML=svg(n.getAttribute("data-ic"));});
+document.getElementById("q").addEventListener("input",function(e){state.q=e.target.value;renderResults();});
+var mail="mailto:"+CONFIG.email;
+var mb=document.getElementById("mailBtn");mb.href=mail;mb.textContent=CONFIG.email;
+var ml=document.getElementById("mailLink");ml.href=mail;ml.textContent=CONFIG.email;
+document.querySelectorAll(".mailInline").forEach(function(a){a.href=mail;a.textContent=CONFIG.email;});
+document.getElementById("year").textContent=new Date().getFullYear();
+function renderSysteme(){
+ document.querySelectorAll('[data-systeme="aff"]').forEach(function(a){a.href=SYSTEME.affiliateUrl;a.target="_blank";a.rel="sponsored nofollow noopener noreferrer";});
+ document.querySelectorAll('[data-systeme="pricing"]').forEach(function(a){a.href=SYSTEME.pricingUrl;a.target="_blank";a.rel="nofollow noopener noreferrer";});
+ var pb=document.getElementById("plans");pb.innerHTML="";
+ SYSTEME.plans.forEach(function(pl){var d=el("div","plan");d.appendChild(el("h5","",pl.name));d.appendChild(el("div","pr",pl.price));var u=el("ul");pl.points.forEach(function(t){u.appendChild(el("li","",t));});d.appendChild(u);pb.appendChild(d);});
+ var pn=document.getElementById("planNote");pn.textContent=SYSTEME.pricingNote+" ";
+ var pa=el("a","","Official pricing page");pa.href=SYSTEME.pricingUrl;pa.target="_blank";pa.rel="nofollow noopener noreferrer";pn.appendChild(pa);
+ var rb=document.getElementById("reviews");rb.innerHTML="";
+ REVIEWS.forEach(function(r){
+  var c=el("article","card");c.appendChild(el("span","tag",r.platform));
+  c.appendChild(el("blockquote","","\u201C"+r.quote+"\u201D"));
+  var w=el("p","who",r.name);
+  if(r.rating){var rt=el("span","rate","\u2605 "+r.rating);rt.setAttribute("aria-label","Rated "+r.rating.replace("/"," out of "));w.appendChild(rt);}
+  c.appendChild(w);
+  var meta=[r.role,r.date].filter(Boolean).join(" \u00B7 ");
+  if(meta)c.appendChild(el("p","meta",meta));
+  var a=el("a","src",r.linkText||("Read on "+r.platform));a.href=r.url;a.target="_blank";a.rel="nofollow noopener noreferrer";c.appendChild(a);
+  rb.appendChild(c);
+ });
+ var plate=document.getElementById("sysLogoPlate"),img=document.getElementById("sysLogo");
+ function fail(){plate.classList.add("err");}
+ img.addEventListener("error",fail);
+ if(img.complete&&img.naturalWidth===0)fail();
+}
+renderChips();renderResults();renderCategories();renderPicks();renderGuides();renderSysteme();
+
+var btn=document.getElementById("menuBtn"),nav=document.getElementById("nav");
+function setMenu(o){nav.classList.toggle("open",o);btn.setAttribute("aria-expanded",String(o));btn.setAttribute("aria-label",o?"Close menu":"Open menu");}
+btn.addEventListener("click",function(){setMenu(!nav.classList.contains("open"));});
+nav.addEventListener("click",function(e){if(e.target.tagName==="A")setMenu(false);});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")setMenu(false);});
 </script>
 </body>
 </html>
- <!-- ToolivoCo GitHub deployment test -->
- 
